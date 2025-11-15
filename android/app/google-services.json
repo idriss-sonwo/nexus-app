@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "566926826955",
+    "project_id": "nexus-c14a3",
+    "storage_bucket": "nexus-c14a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:566926826955:android:487b44981b5fc7d9062a4e",
+        "android_client_info": {
+          "package_name": "com.example.nexus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqRn9lC5vIOy_C5KmBv_n8jeUjvC_jZ3s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
